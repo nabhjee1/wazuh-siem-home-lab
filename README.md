@@ -47,7 +47,7 @@ Executed 5 consecutive failed SMB/IPC$ network logon attempts against a non-exis
 
 Tested Wazuh's `syscheck` File Integrity Monitoring module to detect unauthorized file creation, modification, or deletion in real time on `windows-lab-01`.
 
-![Real Time FIM Alert](screenshots/Real%20Time%20FIM%20Alert.png)
+![Real Time FIM Alert](screenshots/Real_Time_FIM_Alert.png)
 
 ---
 
