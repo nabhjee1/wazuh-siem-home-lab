@@ -21,7 +21,7 @@ A self-hosted single-node **Wazuh v4.14.11** SIEM stack deployed via Docker Desk
 - **Monitored Endpoint:**
   - `windows-lab-01` (`agent.id: 001`) — Microsoft Windows 11 Pro running Wazuh Agent `v4.14.11`
 
-![Active Wazuh Agent](Agent_Active.png)
+![Active Wazuh Agent](screenshots/Agent_Active.png)
 
 ---
 
@@ -37,17 +37,17 @@ Executed 5 consecutive failed SMB/IPC$ network logon attempts against a non-exis
 
 - **Log Validation (`fake_attacker`):** Confirmed Windows Security Event ID `4625` (*An account failed to log on*) was ingested by the Wazuh Manager and indexed into OpenSearch.
 
-![Fake Attacker Logs](Fake_Attacker_Logs.png)
+![Fake Attacker Logs](screenshots/Fake_Attacker_Logs.png)
 
 - **Brute-Force Detection:** Verified Wazuh triggered the corresponding failed logon / brute-force alert inside the dashboard.
 
-![Brute Force Attack Alert](Brute_Force_Attack.png)
+![Brute Force Attack Alert](screenshots/Brute_Force_Attack.png)
 
 #### 2. Real-Time File Integrity Monitoring (FIM)
 
 Tested Wazuh's `syscheck` File Integrity Monitoring module to detect unauthorized file creation, modification, or deletion in real time on `windows-lab-01`.
 
-![Real Time FIM Alert](Real%20Time%20FIM%20Alert.png)
+![Real Time FIM Alert](screenshots/Real%20Time%20FIM%20Alert.png)
 
 ---
 
