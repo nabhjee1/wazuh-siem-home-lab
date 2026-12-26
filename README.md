@@ -55,7 +55,7 @@ Tested Wazuh's `syscheck` File Integrity Monitoring module to detect unauthorize
 
 A full incident scoping and remediation write-up covering the simulated brute-force detection is available here:
 
-- [View Full Incident Report (`incident report.md`)](incident%20report.md)
+- [View Full Incident Report (`incident report.md`)](incident_report.md)
 
 ---
 
